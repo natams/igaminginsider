@@ -1,6 +1,15 @@
 window.NEWS_DATA={
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": [
+  {
+   "date": "2026-12-19",
+   "label": "19 December 2026",
+   "tag": "Product",
+   "title": "Canadian Alliance for Regulated Gaming Sues bet365 Over Online Gambling",
+   "summary": "",
+   "source": "Casino.org",
+   "url": "https://www.casino.org/news/canadian-gaming-carg-bet365-lawsuit/"
+  },
   {
    "date": "2026-12-18",
    "label": "18 December 2026",

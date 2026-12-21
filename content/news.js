@@ -1,6 +1,24 @@
 window.NEWS_DATA={
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "items": [
+  {
+   "date": "2026-12-21",
+   "label": "21 December 2026",
+   "tag": "Market data",
+   "title": "Midnite stands by tier-1 vision as upstart losses mount to £30m",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/sportsbook/2026/12/21/midnite-2025-accounts/"
+  },
+  {
+   "date": "2026-12-21",
+   "label": "21 December 2026",
+   "tag": "Product",
+   "title": "Gambling stocks weekly (14, 18 December): Flutter leads as seven of ten stocks rise",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/21/220258/gambling-stocks-weekly-14-to-18-december/"
+  },
   {
    "date": "2026-12-19",
    "label": "19 December 2026",

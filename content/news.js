@@ -1,6 +1,24 @@
 window.NEWS_DATA={
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "items": [
+  {
+   "date": "2026-12-22",
+   "label": "22 December 2026",
+   "tag": "Takeovers",
+   "title": "evoke, IG Group, Bragg undergo major changes ahead of 2027",
+   "summary": "Gambling firms evoke, Bragg Gaming Group and IG Group are undergoing significant transitional periods ahead of 2027 driven by takeovers, delistings and stock index relegation.",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/features/comment/2026/12/22/ig-group-evoke-bragg-plcs/"
+  },
+  {
+   "date": "2026-12-21",
+   "label": "21 December 2026",
+   "tag": "Operators",
+   "title": "Ex-William Hill product chief Ian Tibot joins Tekkorp in AI push",
+   "summary": "Former William Hill product chief Ian Tibot has joined advisory firm Tekkorp as it partners with Bettingproduct.ai to incorporate artificial intelligence agent technology into its services.",
+   "source": "iGaming Business",
+   "url": "https://igamingbusiness.com/people/ex-william-hill-product-chief-ian-tibot-joins-tekkorp-in-ai-push/"
+  },
   {
    "date": "2026-12-21",
    "label": "21 December 2026",

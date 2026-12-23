@@ -1,6 +1,24 @@
 window.NEWS_DATA={
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
+  {
+   "date": "2026-12-23",
+   "label": "23 December 2026",
+   "tag": "Takeovers",
+   "title": "William Hill: why is a heritage UK bookmaker heading to the Greek stock exchange?",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/featurednews/2026/12/23/william-hill-ballys-intralot-takeover/"
+  },
+  {
+   "date": "2026-12-23",
+   "label": "23 December 2026",
+   "tag": "Operators",
+   "title": "UK Minister gives little away on illegal gambling payments clampdown",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/social-responsibility/2026/12/23/uk-gambling-minister-answers/"
+  },
   {
    "date": "2026-12-22",
    "label": "22 December 2026",

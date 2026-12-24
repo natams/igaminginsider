@@ -1,6 +1,24 @@
 window.NEWS_DATA={
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
+  {
+   "date": "2026-12-24",
+   "label": "24 December 2026",
+   "tag": "Market data",
+   "title": "Horse racing resilient but World Cup eclipse all in Entain’s 2026 trading",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/sportsbook/2026/12/24/horse-racing-world-cup-entain/"
+  },
+  {
+   "date": "2026-12-23",
+   "label": "23 December 2026",
+   "tag": "Takeovers",
+   "title": "The big deals of 2026: Europe’s gambling giants bulk up as Entain looks to slim down",
+   "summary": "",
+   "source": "iGaming Business",
+   "url": "https://igamingbusiness.com/strategy/the-big-deals-of-2026-europes-gambling-giants-bulk-up-as-entain-looks-to-slim-down/"
+  },
   {
    "date": "2026-12-23",
    "label": "23 December 2026",

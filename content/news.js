@@ -1,6 +1,42 @@
 window.NEWS_DATA={
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
+  {
+   "date": "2026-12-25",
+   "label": "25 December 2026",
+   "tag": "Product",
+   "title": "Grand National beats World Cup final as Entain’s biggest betting event of 2026",
+   "summary": "The Grand National was Entain's biggest betting event of 2026, finishing ahead of the World Cup final even though football matches took most top spots.",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/25/220532/entain-biggest-betting-events-2026-grand-national/"
+  },
+  {
+   "date": "2026-12-25",
+   "label": "25 December 2026",
+   "tag": "Product",
+   "title": "PokerStars, 888 and William Hill leave Austria as bwin pauses its online casino",
+   "summary": "PokerStars, 888 and William Hill have exited Austria, whilst bwin has paused its online casino ahead of a deadline for new online licences.",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/25/220509/pokerstars-888-william-hill-bwin-austria-exit/"
+  },
+  {
+   "date": "2026-12-25",
+   "label": "25 December 2026",
+   "tag": "Product",
+   "title": "Penguins, darts and a new heart: How Europe’s gambling brands marked Christmas 2026",
+   "summary": "European gambling operators marked Christmas 2026 using emotional lottery stories, Finnish stocking fillers, and British bookmaker campaigns centred on darts and football.",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/25/220499/gambling-brands-christmas-campaigns-2026/"
+  },
+  {
+   "date": "2026-12-24",
+   "label": "24 December 2026",
+   "tag": "Operators",
+   "title": "How are bookies celebrating Christmas? Coral gets festive while Paddy Power and Betway go to the darts",
+   "summary": "Bookmakers are focusing their Christmas advertising on the sporting calendar, highlighting events such as horse racing, Boxing Day football and the World Darts Championship.",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/marketing/2026/12/24/paddy-power-betway-coral-christmas/"
+  },
   {
    "date": "2026-12-24",
    "label": "24 December 2026",

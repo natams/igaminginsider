@@ -1,6 +1,24 @@
 window.NEWS_DATA={
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "items": [
+  {
+   "date": "2026-12-26",
+   "label": "26 December 2026",
+   "tag": "Takeovers",
+   "title": "Unlicensed gambling firms to be kicked out of sport in time for the 2027/28 football season",
+   "summary": "",
+   "source": "GOV.UK",
+   "url": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season"
+  },
+  {
+   "date": "2026-12-26",
+   "label": "26 December 2026",
+   "tag": "Operators",
+   "title": "Unlicensed gambling companies banned from sponsoring British sport",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/latestnews/2026/12/26/unlicensed-gambling-companies-banned-from-sponsoring-british-sport/"
+  },
   {
    "date": "2026-12-25",
    "label": "25 December 2026",

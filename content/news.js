@@ -1,6 +1,15 @@
 window.NEWS_DATA={
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
+  {
+   "date": "2026-12-26",
+   "label": "26 December 2026",
+   "tag": "Takeovers",
+   "title": "UK confirms August 2027 ban on unlicensed gambling sponsorship",
+   "summary": "The UK has confirmed that an August 2027 ban on unlicensed gambling sponsorships will apply across all sectors without exemptions for existing deals.",
+   "source": "iGaming Business",
+   "url": "https://igamingbusiness.com/legal-compliance/uk-confirms-august-2027-ban-on-unlicensed-gambling-sponsorship/"
+  },
   {
    "date": "2026-12-26",
    "label": "26 December 2026",

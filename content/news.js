@@ -1,6 +1,33 @@
 window.NEWS_DATA={
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
+  {
+   "date": "2026-12-28",
+   "label": "28 December 2026",
+   "tag": "Product",
+   "title": "National Lottery pays out 422 prizes of £1m or more in 2026, worth £961m",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/press-release/2026/12/28/220600/national-lottery-millionaires-2026/"
+  },
+  {
+   "date": "2026-12-28",
+   "label": "28 December 2026",
+   "tag": "Takeovers",
+   "title": "UK to ban unlicensed gambling sponsors from August 2027, with two exemptions",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/28/220575/uk-unlicensed-gambling-sponsorship-ban-2027/"
+  },
+  {
+   "date": "2026-12-28",
+   "label": "28 December 2026",
+   "tag": "Product",
+   "title": "Gambling stocks weekly (21, 25 December): Sportradar leads as eight of ten stocks rise",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/28/220571/gambling-stocks-weekly-21-to-25-december/"
+  },
   {
    "date": "2026-12-26",
    "label": "26 December 2026",

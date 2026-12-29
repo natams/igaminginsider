@@ -1,6 +1,33 @@
 window.NEWS_DATA={
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
+  {
+   "date": "2026-12-29",
+   "label": "29 December 2026",
+   "tag": "Operators",
+   "title": "Paddy Power hits £4m bullseye at World Darts for Prostate Cancer UK",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/sportsbook/2026/12/29/paddy-power-wdc-bullseye/"
+  },
+  {
+   "date": "2026-12-29",
+   "label": "29 December 2026",
+   "tag": "Market data",
+   "title": "Allwyn hires LeoVegas product chief Adrian Vella to lead product, data and AI",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/29/220700/allwyn-adrian-vella-product-data-ai/"
+  },
+  {
+   "date": "2026-12-29",
+   "label": "29 December 2026",
+   "tag": "Tax",
+   "title": "European gambling in 2026: The year’s biggest stories, month by month",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/29/220674/european-gambling-2026-year-in-review/"
+  },
   {
    "date": "2026-12-28",
    "label": "28 December 2026",

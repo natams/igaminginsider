@@ -1,6 +1,42 @@
 window.NEWS_DATA={
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
+  {
+   "date": "2026-12-30",
+   "label": "30 December 2026",
+   "tag": "Market data",
+   "title": "bet365 posts profit slump in preparation for 2026/27 shake-up",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/sportsbook/2026/12/30/bet365-revenue-profit-2026/"
+  },
+  {
+   "date": "2026-12-30",
+   "label": "30 December 2026",
+   "tag": "Operators",
+   "title": "Gambling’s hopes and disappointments of 2026",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/featurednews/2026/12/30/2026-global-gambling-news/"
+  },
+  {
+   "date": "2026-12-30",
+   "label": "30 December 2026",
+   "tag": "Product",
+   "title": "Evoke CEO and CFO to leave the board as Bally’s Intralot takes over on 1 January",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/30/220772/evoke-ceo-cfo-leave-board-ballys-intralot/"
+  },
+  {
+   "date": "2026-12-30",
+   "label": "30 December 2026",
+   "tag": "Tax",
+   "title": "UK prize draw industry to get its own conference in Birmingham in May 2027",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/press-release/2026/12/30/220731/prize-draw-competition-summit-birmingham-2027/"
+  },
   {
    "date": "2026-12-29",
    "label": "29 December 2026",
@@ -684,15 +720,6 @@ window.NEWS_DATA={
    "summary": "Online casino and slots profits are now taxed at 40%. A separate 25% rate for online sports betting follows from 1 April 2027, with UK horse racing bets kept at 15%.",
    "source": "GOV.UK",
    "url": "https://www.gov.uk/government/publications/changes-to-gambling-duties/gambling-duty-changes"
-  },
-  {
-   "date": "2026-01-19",
-   "label": "19 January 2026",
-   "tag": "Bonuses",
-   "title": "Bonus wagering capped at 10x, mixed offers banned",
-   "summary": "Licensed operators can no longer ask you to play bonus funds more than ten times before withdrawing, and promotions can no longer mix products such as betting and casino.",
-   "source": "Gambling Commission",
-   "url": "https://www.gamblingcommission.gov.uk/news/article/gambling-promotions-to-be-safer-and-simpler"
   }
  ]
 };

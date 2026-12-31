@@ -1,6 +1,51 @@
 window.NEWS_DATA={
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
+  {
+   "date": "2026-12-31",
+   "label": "31 December 2026",
+   "tag": "Tax",
+   "title": "Betfred closures, Farage’s by-election, Bally’s buys evoke: SBC’s biggest stories of the year, part two",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/features/2026/12/31/sbc-news-stories-of-2026/"
+  },
+  {
+   "date": "2026-12-30",
+   "label": "30 December 2026",
+   "tag": "Product",
+   "title": "Flutter, Banijay, Kaizen: the biggest appointments of 2026",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/features/2026/12/30/biggest-appointments-of-2026/"
+  },
+  {
+   "date": "2026-12-30",
+   "label": "30 December 2026",
+   "tag": "Tax",
+   "title": "These are the stories that gripped our readers in 2026",
+   "summary": "",
+   "source": "iGaming Business",
+   "url": "https://igamingbusiness.com/casino/stories-that-shaped-gambling-2026/"
+  },
+  {
+   "date": "2026-12-30",
+   "label": "30 December 2026",
+   "tag": "Market data",
+   "title": "Bet365 Revenue Hits Record £4.04B but International Costs Erase Profit",
+   "summary": "",
+   "source": "Casino.org",
+   "url": "https://www.casino.org/news/bet365-revenue-hits-record-4-04b-but-international-costs-erase-profit/"
+  },
+  {
+   "date": "2026-12-30",
+   "label": "30 December 2026",
+   "tag": "Tax",
+   "title": "bet365 posts an operating loss despite record revenue as new market costs rise",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/30/220783/bet365-annual-results-2026-operating-loss/"
+  },
   {
    "date": "2026-12-30",
    "label": "30 December 2026",
@@ -675,51 +720,6 @@ window.NEWS_DATA={
    "summary": "About 300 jobs go at the Stoke on Trent headquarters and the rest in Malta and Gibraltar, with voluntary redundancy offered first.",
    "source": "Racing Post",
    "url": "https://www.racingpost.com/news/industry/betting-industry/bet365-to-cut-340-jobs-in-latest-blow-from-higher-gambling-taxes-aDMCy8c3OFEs/"
-  },
-  {
-   "date": "2026-09-07",
-   "label": "7 September 2026",
-   "tag": "Regulation",
-   "title": "Ruth Evans named new Chair of the Gambling Commission",
-   "summary": "The Department for Culture, Media and Sport announced the appointment of a new Chair for the regulator.",
-   "source": "Gambling Commission",
-   "url": "https://www.gamblingcommission.gov.uk/news"
-  },
-  {
-   "date": "2026-08-05",
-   "label": "August 2026",
-   "tag": "Product",
-   "title": "LeoVegas brings its own Tiger sportsbook to the UK",
-   "summary": "BetMGM, LeoVegas and BetUK customers now bet on Tiger, the in house sportsbook LeoVegas Group built on technology MGM Resorts bought from Tipico US.",
-   "source": "Gambling.com",
-   "url": "https://www.gambling.com/uk/news/leovegas-launches-tiger-sportsbook-in-the-uk"
-  },
-  {
-   "date": "2026-07-23",
-   "label": "23 July 2026",
-   "tag": "Enforcement",
-   "title": "Evolution agrees £4.75m settlement",
-   "summary": "The live casino supplier agreed to pay £4.75 million after the Commission found it had supplied games to unlicensed gambling businesses.",
-   "source": "CMS",
-   "url": "https://cms.law/en/gbr/legal-updates/gambling-commission-targets-software-suppliers-and-operators-in-latest-enforcement-round"
-  },
-  {
-   "date": "2026-06-30",
-   "label": "30 June 2026",
-   "tag": "Enforcement",
-   "title": "Betfred.com operator agrees £900,000 settlement",
-   "summary": "Petfre (Gibraltar) Limited, which runs betfred.com, agreed a regulatory settlement after a licence review.",
-   "source": "CMS",
-   "url": "https://cms.law/en/gbr/legal-updates/gambling-commission-targets-software-suppliers-and-operators-in-latest-enforcement-round"
-  },
-  {
-   "date": "2026-04-01",
-   "label": "1 April 2026",
-   "tag": "Tax",
-   "title": "Remote Gaming Duty jumps from 21% to 40%",
-   "summary": "Online casino and slots profits are now taxed at 40%. A separate 25% rate for online sports betting follows from 1 April 2027, with UK horse racing bets kept at 15%.",
-   "source": "GOV.UK",
-   "url": "https://www.gov.uk/government/publications/changes-to-gambling-duties/gambling-duty-changes"
   }
  ]
 };

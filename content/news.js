@@ -1,6 +1,51 @@
 window.NEWS_DATA={
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
+  {
+   "date": "2027-01-01",
+   "label": "1 January 2027",
+   "tag": "Product",
+   "title": "Bally’s Intralot to issue 120.9m new shares to pay for about half of Evoke",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2027/01/01/220920/ballys-intralot-evoke-new-shares/"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "1 January 2027",
+   "tag": "Tax",
+   "title": "Britain’s net betting shop losses almost triple, with machine tax rise still to come",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2027/01/01/220853/uk-betting-shop-closures-analysis-2026/"
+  },
+  {
+   "date": "2026-12-31",
+   "label": "31 December 2026",
+   "tag": "Operators",
+   "title": "UK betting shops in 2026: a timeline of decline?",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/retail/2026/12/31/uk-betting-shops-in-2026-a-timeline-of-decline/"
+  },
+  {
+   "date": "2026-12-31",
+   "label": "31 December 2026",
+   "tag": "Operators",
+   "title": "GamCare plans 2027 regional rollout backed by NHS funds",
+   "summary": "",
+   "source": "SBC News",
+   "url": "https://sbcnews.co.uk/europe/uk/2026/12/31/gamcare-nhs-funds/"
+  },
+  {
+   "date": "2026-12-31",
+   "label": "31 December 2026",
+   "tag": "Product",
+   "title": "Paddy Power’s darts donations to Prostate Cancer UK pass £4m",
+   "summary": "",
+   "source": "European Gaming",
+   "url": "https://europeangaming.eu/portal/latest-news/2026/12/31/220820/paddy-power-prostate-cancer-uk-4m-darts/"
+  },
   {
    "date": "2026-12-31",
    "label": "31 December 2026",
@@ -675,51 +720,6 @@ window.NEWS_DATA={
    "summary": "Betfred is consulting on up to 150 roles at its offices in Warrington and Manchester, after earlier rounds of shop closures. The bookmaker blames the combined effect of higher gambling taxes.",
    "source": "ITV News",
    "url": "https://www.itv.com/news/2026-12-03/betfred-to-axe-up-to-150-more-jobs-after-gambling-tax-hikes"
-  },
-  {
-   "date": "2026-11-30",
-   "label": "30 November 2026",
-   "tag": "Regulation",
-   "title": "Regulator can now get illegal gambling sites switched off",
-   "summary": "Under the Crime and Policing Act 2026, the Gambling Commission can ask the courts to suspend domain names and IP addresses used by unlicensed operators that target British players.",
-   "source": "Yogonet",
-   "url": "https://www.yogonet.com/international/news/2026/12/02/127599-uk-gambling-commission-gains-new-powers-to-suspend-illegal-gambling-websites"
-  },
-  {
-   "date": "2026-10-29",
-   "label": "Autumn Budget 2026",
-   "tag": "Tax",
-   "title": "Machine Games Duty rises from 20% to 25%",
-   "summary": "The Autumn 2026 Budget raised the duty on gaming machines, which land based operators say adds pressure on arcades, bingo halls and betting shops.",
-   "source": "GC Authority",
-   "url": "https://gcauthority.com/news/uk-gambling-commission-pushes-back-on-premises-explosion-claims-as-illegal-gambling-enforcement-intensifies/"
-  },
-  {
-   "date": "2026-10-20",
-   "label": "20 October 2026",
-   "tag": "Operators",
-   "title": "Flutter to cut up to 1,400 UK and Ireland jobs",
-   "summary": "The owner of Paddy Power, Betfair and Sky Bet is restructuring its UK and Ireland division after the UK tax rises, with roles in Leeds, Dublin, Porto and Cluj Napoca affected.",
-   "source": "SBC News",
-   "url": "https://sbcnews.co.uk/sportsbook/2026/10/20/flutter-cuts-1400-uki-jobs/"
-  },
-  {
-   "date": "2026-10-01",
-   "label": "1 October 2026",
-   "tag": "Regulation",
-   "title": "Gambling Commission fees go up by around 25%",
-   "summary": "Application and annual licence fees for operators rose on 1 October 2026, adding to the cost of running a licensed business in Great Britain.",
-   "source": "Chambers and Partners",
-   "url": "https://chambers.com/practice-guides/guides/gaming-law-2026/uk/trends-and-developments"
-  },
-  {
-   "date": "2026-09-08",
-   "label": "8 September 2026",
-   "tag": "Operators",
-   "title": "bet365 to cut around 340 roles",
-   "summary": "About 300 jobs go at the Stoke on Trent headquarters and the rest in Malta and Gibraltar, with voluntary redundancy offered first.",
-   "source": "Racing Post",
-   "url": "https://www.racingpost.com/news/industry/betting-industry/bet365-to-cut-340-jobs-in-latest-blow-from-higher-gambling-taxes-aDMCy8c3OFEs/"
   }
  ]
 };

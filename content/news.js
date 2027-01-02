@@ -1,5 +1,5 @@
 window.NEWS_DATA={
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "date": "2027-01-01",
